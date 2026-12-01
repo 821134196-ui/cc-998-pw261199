@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="sans-serif" font-size="11">
+<rect width="760" height="380" fill="white"/>
+<text x="380.0" y="22" text-anchor="middle" font-size="15" font-weight="bold">Bytes written to spill runs vs budget</text>
+<line x1="70" y1="310" x2="590" y2="310" stroke="#333"/>
+<rect x="70" y="53.7" width="116.5" height="6.7" fill="#d1495b" opacity="0.35"/>
+<text x="190.5" y="59.3">2086.5 KiB</text>
+<rect x="70" y="61.1" width="96.0" height="6.7" fill="#d1495b" opacity="0.51"/>
+<text x="170.0" y="66.7">1720.2 KiB</text>
+<rect x="70" y="68.6" width="0.0" height="6.7" fill="#d1495b" opacity="0.68"/>
+<rect x="70" y="76.0" width="0.0" height="6.7" fill="#d1495b" opacity="0.84"/>
+<text x="64" y="72.3" text-anchor="end">skewed hotkey</text>
+<rect x="70" y="90.9" width="496.9" height="6.7" fill="#2e86ab" opacity="0.35"/>
+<text x="570.9" y="96.4">8900.1 KiB</text>
+<rect x="70" y="98.3" width="496.8" height="6.7" fill="#2e86ab" opacity="0.51"/>
+<text x="570.8" y="103.9">8898.1 KiB</text>
+<rect x="70" y="105.7" width="115.5" height="6.7" fill="#2e86ab" opacity="0.68"/>
+<text x="189.5" y="111.3">2069.3 KiB</text>
+<rect x="70" y="113.1" width="50.7" height="6.7" fill="#2e86ab" opacity="0.84"/>
+<text x="124.7" y="118.7">908.9 KiB</text>
+<text x="64" y="109.4" text-anchor="end">uniform distinct</text>
+<rect x="70" y="128.0" width="218.3" height="6.7" fill="#66a182" opacity="0.35"/>
+<text x="292.3" y="133.6">3910.0 KiB</text>
+<rect x="70" y="135.4" width="46.7" height="6.7" fill="#66a182" opacity="0.51"/>
+<text x="120.7" y="141.0">836.9 KiB</text>
+<rect x="70" y="142.9" width="0.0" height="6.7" fill="#66a182" opacity="0.68"/>
+<rect x="70" y="150.3" width="0.0" height="6.7" fill="#66a182" opacity="0.84"/>
+<text x="64" y="146.6" text-anchor="end">short left stream</text>
+<rect x="70" y="165.1" width="0.0" height="6.7" fill="#8d99ae" opacity="0.35"/>
+<rect x="70" y="172.6" width="0.0" height="6.7" fill="#8d99ae" opacity="0.51"/>
+<rect x="70" y="180.0" width="0.0" height="6.7" fill="#8d99ae" opacity="0.68"/>
+<rect x="70" y="187.4" width="0.0" height="6.7" fill="#8d99ae" opacity="0.84"/>
+<text x="64" y="183.7" text-anchor="end">empty left</text>
+<rect x="70" y="202.3" width="0.0" height="6.7" fill="#b5838d" opacity="0.35"/>
+<rect x="70" y="209.7" width="0.0" height="6.7" fill="#b5838d" opacity="0.51"/>
+<rect x="70" y="217.1" width="0.0" height="6.7" fill="#b5838d" opacity="0.68"/>
+<rect x="70" y="224.6" width="0.0" height="6.7" fill="#b5838d" opacity="0.84"/>
+<text x="64" y="220.9" text-anchor="end">empty right</text>
+<rect x="70" y="239.4" width="0.0" height="6.7" fill="#cdd5df" opacity="0.35"/>
+<rect x="70" y="246.9" width="0.0" height="6.7" fill="#cdd5df" opacity="0.51"/>
+<rect x="70" y="254.3" width="0.0" height="6.7" fill="#cdd5df" opacity="0.68"/>
+<rect x="70" y="261.7" width="0.0" height="6.7" fill="#cdd5df" opacity="0.84"/>
+<text x="64" y="258.0" text-anchor="end">both empty</text>
+<rect x="70" y="276.6" width="520.0" height="6.7" fill="#e09f3e" opacity="0.35"/>
+<text x="594.0" y="282.1">9314.2 KiB</text>
+<rect x="70" y="284.0" width="113.5" height="6.7" fill="#e09f3e" opacity="0.51"/>
+<text x="187.5" y="289.6">2033.7 KiB</text>
+<rect x="70" y="291.4" width="0.0" height="6.7" fill="#e09f3e" opacity="0.68"/>
+<rect x="70" y="298.9" width="0.0" height="6.7" fill="#e09f3e" opacity="0.84"/>
+<text x="64" y="295.1" text-anchor="end">disjoint</text>
+<rect x="604" y="58" width="12" height="12" fill="#555" opacity="0.35"/>
+<text x="620" y="68">4.0 KiB</text>
+<rect x="604" y="76" width="12" height="12" fill="#555" opacity="0.51"/>
+<text x="620" y="86">32.0 KiB</text>
+<rect x="604" y="94" width="12" height="12" fill="#555" opacity="0.68"/>
+<text x="620" y="104">256.0 KiB</text>
+<rect x="604" y="112" width="12" height="12" fill="#555" opacity="0.84"/>
+<text x="620" y="122">2048.0 KiB</text>
+</svg>
